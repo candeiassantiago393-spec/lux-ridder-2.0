@@ -354,9 +354,8 @@ body.lang-en h3[data-lang="en"] { display: block; }
 }
 .tour__media {
   position: absolute; inset: 0; z-index: -2;
-  background-image: var(--img);
-  background-size: cover;
-  background-position: center;
+  width: 100%; height: 100%;
+  object-fit: cover;
   transition: transform 0.7s var(--ease);
 }
 .tour::before {
