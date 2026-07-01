@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lux Ride Experience Portugal — Tours privados e transfers premium em Portugal. Experiências personalizadas, discretas e confortáveis. Lisboa, Sintra, Cascais e mais." />
+  <title>Lux Ride Experience Portugal — Private Tours & Premium Transfers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/lux-ride.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="Lux Ride Experience Portugal">
+        <span class="brand__mark">
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M4 27c8-2 14-9 20-16 3 5 8 8 12 9-8 3-14 9-20 16-3-5-8-8-12-9z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>LUX RIDE</strong>
+          <em>Experience Portugal</em>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about"><span data-lang="pt">Sobre</span><span data-lang="en">About</span></a>
+        <a href="#tours"><span data-lang="pt">Experiências</span><span data-lang="en">Experiences</span></a>
+        <a href="#services"><span data-lang="pt">Serviços</span><span data-lang="en">Services</span></a>
+        <a href="#contact"><span data-lang="pt">Contacto</span><span data-lang="en">Contact</span></a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" id="btnPT" class="active" onclick="setLanguage('pt')">PT</button>
+          <button type="button" id="btnEN" onclick="setLanguage('en')">EN</button>
+        </div>
+        <a class="btn btn--gold header__cta" href="#contact">
+          <span data-lang="pt">Solicitar orçamento</span>
+          <span data-lang="en">Request quote</span>
+        </a>
+        <button class="menu-btn" type="button" aria-label="Menu" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <main>
+  <section id="home" class="hero">
+    <div class="hero__video">
+      <video autoplay muted loop playsinline preload="auto" poster="assets/img/about.png">
+        <source src="assets/video/hero-tesla.webm" type="video/webm" />
+        <source src="assets/video/hero-white-sports.mp4" type="video/mp4" />
+        <source src="assets/video/hero-white-car.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <span class="eyebrow">
+          <span data-lang="pt">Tours privados &amp; transfers premium</span>
+          <span data-lang="en">Private tours &amp; premium transfers</span>
+        </span>
+        <h1 class="hero__title">
+          <span data-lang="pt">Portugal, vivido<br><em>ao seu ritmo.</em></span>
+          <span data-lang="en">Portugal, experienced<br><em>your way.</em></span>
+        </h1>
+        <p class="hero__text">
+          <span data-lang="pt">Deslocações confortáveis, organização simples e um serviço discreto — desde transfers de aeroporto a tours privados pelos destinos mais marcantes do país.</span>
+          <span data-lang="en">Comfortable journeys, simple planning and discreet service — from airport transfers to private tours across the country's most remarkable destinations.</span>
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--gold">
+            <span data-lang="pt">Solicitar orçamento</span>
+            <span data-lang="en">Request quote</span>
+          </a>
+          <a href="#tours" class="btn btn--ghost">
+            <span data-lang="pt">Ver experiências</span>
+            <span data-lang="en">View experiences</span>
+          </a>
+        </div>
+        <ul class="hero__trust">
+          <li>
+            <strong>100%</strong>
+            <span data-lang="pt">Privado</span><span data-lang="en">Private</span>
+          </li>
+          <li>
+            <strong>24/7</strong>
+            <span data-lang="pt">WhatsApp</span><span data-lang="en">WhatsApp</span>
+          </li>
+          <li>
+            <strong>Lisboa</strong>
+            <span data-lang="pt">&amp; arredores</span><span data-lang="en">&amp; surroundings</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll">
+      <span data-lang="pt">Descobrir</span><span data-lang="en">Discover</span>
+      <i></i>
+    </a>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">
+          <span data-lang="pt">Sobre a experiência</span>
+          <span data-lang="en">About the experience</span>
+        </span>
+        <h2 class="section__title">
+          <span data-lang="pt">Mais do que transporte.<br>Uma experiência privada em Portugal.</span>
+          <span data-lang="en">More than transportation.<br>A private experience in Portugal.</span>
+        </h2>
+      </div>
+
+      <div class="about__grid">
+        <figure class="about__image">
+          <img src="assets/img/about.png" alt="Veículo premium Lux Ride" loading="lazy" />
+        </figure>
+
+        <div class="about__body">
+          <p class="about__lead">
+            <span data-lang="pt">A Lux Ride Experience Portugal foi pensada para clientes que procuram deslocações confortáveis, organização simples e um serviço discreto — desde transfers até tours privados por alguns dos destinos mais marcantes do país.</span>
+            <span data-lang="en">Lux Ride Experience Portugal is designed for clients seeking comfortable journeys, simple planning and discreet service — from transfers to private tours across some of the country's most remarkable destinations.</span>
+          </p>
+
+          <ul class="about__points">
+            <li>
+              <span class="about__num">01</span>
+              <div>
+                <strong data-lang="pt">Atendimento personalizado</strong>
+                <strong data-lang="en">Personalised service</strong>
+                <p data-lang="pt">Cada pedido é tratado de acordo com o objetivo, horário, número de passageiros e preferências do cliente.</p>
+                <p data-lang="en">Each request is handled according to the goal, schedule, number of passengers and client preferences.</p>
+              </div>
+            </li>
+            <li>
+              <span class="about__num">02</span>
+              <div>
+                <strong data-lang="pt">Experiências privadas</strong>
+                <strong data-lang="en">Private experiences</strong>
+                <p data-lang="pt">Sem grupos desconhecidos, sem pressa e com maior controlo sobre o percurso.</p>
+                <p data-lang="en">No unknown groups, no rush and greater control over the route.</p>
+              </div>
+            </li>
+            <li>
+              <span class="about__num">03</span>
+              <div>
+                <strong data-lang="pt">Serviço premium</strong>
+                <strong data-lang="en">Premium service</strong>
+                <p data-lang="pt">Imagem cuidada, conforto, pontualidade e comunicação direta por WhatsApp.</p>
+                <p data-lang="en">Refined presentation, comfort, punctuality and direct communication via WhatsApp.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experiences / Tours ===== -->
+  <section id="tours" class="section tours">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <span class="eyebrow">
+          <span data-lang="pt">Experiências privadas</span>
+          <span data-lang="en">Private experiences</span>
+        </span>
+        <h2 class="section__title">
+          <span data-lang="pt">Tours e percursos selecionados</span>
+          <span data-lang="en">Selected tours and routes</span>
+        </h2>
+        <p class="section__subtitle">
+          <span data-lang="pt">Os percursos podem ser adaptados ao tempo disponível, preferências do cliente e pontos de interesse desejados. Orçamento sob consulta.</span>
+          <span data-lang="en">Routes can be adapted to available time, client preferences and desired points of interest. Quote upon request.</span>
+        </p>
+      </div>
+
+      <div class="tours__grid">
+        <article class="tour" style="--img:url('assets/img/tour-sintra.jpg')">
+          <div class="tour__media"></div>
+          <div class="tour__content">
+            <h3>Sintra Private Tour</h3>
+            <p data-lang="pt">Uma experiência privada por Sintra, com possibilidade de incluir pontos emblemáticos, miradouros e paragens fotográficas.</p>
+            <p data-lang="en">A private experience through Sintra, with the possibility to include iconic landmarks, viewpoints and photo stops.</p>
+            <div class="tags"><span>Sintra</span><span>Private</span><span>Premium</span></div>
+          </div>
+        </article>
+
+        <article class="tour" style="--img:url('assets/img/tour-ericeira.jpg')">
+          <div class="tour__media"></div>
+          <div class="tour__content">
+            <h3>Ericeira, Mafra &amp; Azenhas do Mar</h3>
+            <p data-lang="pt">Percurso costeiro e cultural, combinando paisagens atlânticas, património e aldeias com forte identidade portuguesa.</p>
+            <p data-lang="en">A coastal and cultural route combining Atlantic landscapes, heritage and villages with a strong Portuguese identity.</p>
+            <div class="tags"><span>Coast</span><span>Culture</span><span>Views</span></div>
+          </div>
+        </article>
+
+        <article class="tour" style="--img:url('assets/img/tour-arrabida.jpg')">
+          <div class="tour__media"></div>
+          <div class="tour__content">
+            <h3>Setúbal &amp; Arrábida</h3>
+            <p data-lang="pt">Experiência pela zona de Setúbal e Serra da Arrábida, ideal para paisagens naturais, costa e ambiente premium descontraído.</p>
+            <p data-lang="en">An experience through Setúbal and Arrábida Natural Park, ideal for natural landscapes, coastline and a relaxed premium atmosphere.</p>
+            <div class="tags"><span>Arrábida</span><span>Nature</span><span>Coastline</span></div>
+          </div>
+        </article>
+
+        <article class="tour" style="--img:url('assets/img/tour-obidos.jpg')">
+          <div class="tour__media"></div>
+          <div class="tour__content">
+            <h3>Óbidos, Nazaré &amp; Fátima</h3>
+            <p data-lang="pt">Percurso de dia completo com forte componente cultural, religiosa e paisagística, ajustável ao ritmo do cliente.</p>
+            <p data-lang="en">A full-day route with cultural, religious and scenic highlights, adjustable to the client's pace.</p>
+            <div class="tags"><span>Full day</span><span>Heritage</span><span>Portugal</span></div>
+          </div>
+        </article>
+
+        <article class="tour" style="--img:url('assets/img/tour-evora.jpg')">
+          <div class="tour__media"></div>
+          <div class="tour__content">
+            <h3>Évora Private Experience</h3>
+            <p data-lang="pt">Uma experiência no Alentejo com história, gastronomia e ambiente calmo, pensada para clientes que valorizam cultura e conforto.</p>
+            <p data-lang="en">An Alentejo experience with history, gastronomy and a calm atmosphere, designed for clients who value culture and comfort.</p>
+            <div class="tags"><span>Alentejo</span><span>History</span><span>Gastronomy</span></div>
+          </div>
+        </article>
+
+        <article class="tour" style="--img:url('assets/img/tour-comporta.jpg')">
+          <div class="tour__media"></div>
+          <div class="tour__content">
+            <h3>Comporta Private Experience</h3>
+            <p data-lang="pt">Percurso premium para quem procura praia, natureza, tranquilidade e uma experiência mais exclusiva.</p>
+            <p data-lang="en">A premium route for those seeking beach, nature, tranquillity and a more exclusive experience.</p>
+            <div class="tags"><span>Beach</span><span>Relax</span><span>Exclusive</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="tours__extra">
+        <article class="feature">
+          <div class="feature__icon">★</div>
+          <h3 data-lang="pt">Experiência personalizada</h3>
+          <h3 data-lang="en">Tailor-made experience</h3>
+          <p data-lang="pt">O cliente pode combinar destinos, escolher horários, pedir paragens específicas e criar uma experiência à medida.</p>
+          <p data-lang="en">The client may combine destinations, choose schedules, request specific stops and create a fully tailored experience.</p>
+          <a href="#contact" class="link-arrow"><span data-lang="pt">Pedir proposta</span><span data-lang="en">Request proposal</span> →</a>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">＋</div>
+          <h3 data-lang="pt">Combinação de destinos</h3>
+          <h3 data-lang="en">Destination combination</h3>
+          <p data-lang="pt">Possibilidade de juntar vários pontos de interesse no mesmo pedido, mediante disponibilidade e duração pretendida.</p>
+          <p data-lang="en">Possibility to combine several points of interest in the same request, depending on availability and desired duration.</p>
+          <a href="#contact" class="link-arrow"><span data-lang="pt">Consultar disponibilidade</span><span data-lang="en">Check availability</span> →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <span class="eyebrow">
+          <span data-lang="pt">Serviços adicionais</span>
+          <span data-lang="en">Additional services</span>
+        </span>
+        <h2 class="section__title">
+          <span data-lang="pt">Soluções premium para deslocações privadas</span>
+          <span data-lang="en">Premium solutions for private mobility</span>
+        </h2>
+        <p class="section__subtitle">
+          <span data-lang="pt">Além dos tours privados, a Lux Ride Experience Portugal disponibiliza serviços personalizados para viagens, compromissos e rotinas familiares.</span>
+          <span data-lang="en">In addition to private tours, Lux Ride Experience Portugal provides tailored services for travel, appointments and family routines.</span>
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <article class="service">
+          <figure class="service__media"><img src="assets/img/service-airport.jpg" alt="Airport Transfer" loading="lazy" /></figure>
+          <div class="service__body">
+            <span class="service__icon">✈</span>
+            <h3>Airport Transfer</h3>
+            <p data-lang="pt">Transfer privado de/para o aeroporto, com foco em pontualidade, conforto e receção cuidada.</p>
+            <p data-lang="en">Private transfer to/from the airport, focused on punctuality, comfort and a refined arrival experience.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service__media"><img src="assets/img/service-school.jpg" alt="Transporte escolar privado" loading="lazy" /></figure>
+          <div class="service__body">
+            <span class="service__icon">⌂</span>
+            <h3 data-lang="pt">Transporte escolar privado</h3>
+            <h3 data-lang="en">Private school transport</h3>
+            <p data-lang="pt">Solução para transporte de crianças para a escola, mediante acordo prévio, horários definidos e confiança no serviço.</p>
+            <p data-lang="en">A solution for transporting children to school, subject to prior agreement, defined schedules and service reliability.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <figure class="service__media"><img src="assets/img/service-executive.jpg" alt="Deslocações executivas" loading="lazy" /></figure>
+          <div class="service__body">
+            <span class="service__icon">◆</span>
+            <h3 data-lang="pt">Deslocações executivas</h3>
+            <h3 data-lang="en">Executive journeys</h3>
+            <p data-lang="pt">Transporte privado para reuniões, eventos, hotéis, restaurantes ou compromissos especiais.</p>
+            <p data-lang="en">Private transport for meetings, events, hotels, restaurants or special appointments.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">
+          <span data-lang="pt">Pedido de orçamento</span>
+          <span data-lang="en">Quote request</span>
+        </span>
+        <h2 class="section__title">
+          <span data-lang="pt">Conte-nos a experiência que pretende criar.</span>
+          <span data-lang="en">Tell us the experience you want to create.</span>
+        </h2>
+        <p class="section__subtitle">
+          <span data-lang="pt">Preencha o formulário e envie o pedido diretamente por WhatsApp. A resposta será ajustada ao percurso, data, duração e necessidades do cliente.</span>
+          <span data-lang="en">Fill in the form and send the request directly via WhatsApp. The reply will be adjusted to the route, date, duration and client needs.</span>
+        </p>
+      </div>
+
+      <div class="contact__grid">
+        <aside class="contact__panel">
+          <h3 data-lang="pt">Contacto direto</h3>
+          <h3 data-lang="en">Direct contact</h3>
+          <p data-lang="pt">Para uma resposta mais rápida, indique destino, data, hora, número de passageiros e tipo de serviço pretendido.</p>
+          <p data-lang="en">For a faster reply, indicate destination, date, time, number of passengers and the type of service required.</p>
+
+          <a class="btn btn--gold btn--block" href="https://wa.me/351935723941" target="_blank" rel="noopener">
+            <span data-lang="pt">Abrir WhatsApp</span>
+            <span data-lang="en">Open WhatsApp</span>
+          </a>
+
+          <dl class="contact__list">
+            <div>
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/351935723941" target="_blank" rel="noopener">+351 935 723 941</a></dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/lux_ride_experience?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">@lux_ride_experience</a></dd>
+            </div>
+            <div>
+              <dt><span data-lang="pt">Zona de operação</span><span data-lang="en">Operating area</span></dt>
+              <dd><span data-lang="pt">Lisboa, Sintra, Cascais e outros destinos sob consulta</span><span data-lang="en">Lisbon, Sintra, Cascais and other destinations upon request</span></dd>
+            </div>
+          </dl>
+        </aside>
+
+        <form class="contact__form" onsubmit="sendToWhatsApp(event)">
+          <h3 data-lang="pt">Formulário de pedido</h3>
+          <h3 data-lang="en">Request form</h3>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="name"><span data-lang="pt">Nome</span><span data-lang="en">Name</span></label>
+              <input id="name" type="text" placeholder="Nome / Name" required />
+            </div>
+            <div class="field">
+              <label for="phone"><span data-lang="pt">Contacto</span><span data-lang="en">Contact</span></label>
+              <input id="phone" type="text" placeholder="Telefone / WhatsApp" required />
+            </div>
+            <div class="field">
+              <label for="service"><span data-lang="pt">Tipo de serviço</span><span data-lang="en">Service type</span></label>
+              <select id="service">
+                <option value="Tour privado">Tour privado / Private tour</option>
+                <option value="Transfer aeroporto">Transfer aeroporto / Airport transfer</option>
+                <option value="Transporte escolar privado">Transporte escolar privado / Private school transport</option>
+                <option value="Experiência personalizada">Experiência personalizada / Tailor-made experience</option>
+                <option value="Deslocação executiva">Deslocação executiva / Executive journey</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="date"><span data-lang="pt">Data pretendida</span><span data-lang="en">Preferred date</span></label>
+              <input id="date" type="date" />
+            </div>
+            <div class="field">
+              <label for="passengers"><span data-lang="pt">N.º de passageiros</span><span data-lang="en">Passengers</span></label>
+              <input id="passengers" type="number" min="1" placeholder="Ex.: 2" />
+            </div>
+            <div class="field">
+              <label for="destination"><span data-lang="pt">Destino / percurso</span><span data-lang="en">Destination / route</span></label>
+              <input id="destination" type="text" placeholder="Ex.: Sintra, Cascais, Arrábida..." />
+            </div>
+            <div class="field field--full">
+              <label for="message"><span data-lang="pt">Mensagem</span><span data-lang="en">Message</span></label>
+              <textarea id="message" placeholder="Descreva o pedido, horários, locais de recolha, paragens pretendidas ou detalhes importantes."></textarea>
+            </div>
+          </div>
+
+          <button class="btn btn--gold btn--block" type="submit">
+            <span data-lang="pt">Enviar pedido por WhatsApp</span>
+            <span data-lang="en">Send request via WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <strong>LUX RIDE</strong>
+        <em>Experience Portugal</em>
+        <p>Private Tours &amp; Premium Transfers</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about"><span data-lang="pt">Sobre</span><span data-lang="en">About</span></a>
+        <a href="#tours"><span data-lang="pt">Experiências</span><span data-lang="en">Experiences</span></a>
+        <a href="#services"><span data-lang="pt">Serviços</span><span data-lang="en">Services</span></a>
+        <a href="#contact"><span data-lang="pt">Contacto</span><span data-lang="en">Contact</span></a>
+      </nav>
+      <div class="footer__contact">
+        <a href="https://wa.me/351935723941" target="_blank" rel="noopener">+351 935 723 941</a>
+        <a href="https://www.instagram.com/lux_ride_experience?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">@lux_ride_experience</a>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>© <span id="year"></span> Lux Ride Experience Portugal.</p>
+      <p data-lang="pt">Website desenvolvido para apresentação profissional do serviço.</p>
+      <p data-lang="en">Website developed for professional service presentation.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/351935723941" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="assets/js/lux-ride.js"></script>
+</body>
+</html>
